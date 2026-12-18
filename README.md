@@ -29,6 +29,10 @@ It works on its own, and also as a provider of the DevLMS payment hub, which off
 
 Use a test key first: Moyasar's test mode takes payments without moving money. Test cards are listed in [Moyasar's docs](https://docs.moyasar.com/guides/card-payments/test-cards).
 
+This is an alpha release. The automated tests use the API responses in Moyasar's documentation; we have not yet run it with a real Moyasar account. Make a full test payment before you sell, and [tell us](https://github.com/devlms/moodle-paygw_moyasar/issues) if something goes wrong.
+
+Step by step: [English](https://devlms.com/payment-gateways/moyasar-moodle/), [العربية](https://devlms.com/ar/payment-gateways/moyasar-moodle/).
+
 Nothing needs setting up in the Moyasar dashboard: each invoice tells Moyasar where to send the payer back and where to post the result.
 
 ## Requirements
