@@ -32,6 +32,7 @@ $string['checkagain'] = 'Check again';
 $string['error:api'] = 'Moyasar: {$a}';
 $string['error:busy'] = 'This payment is being checked right now. Try again in a moment.';
 $string['error:currency'] = 'Moyasar takes SAR, AED, BHD, KWD, QAR and USD. Prices in other currencies cannot be paid with it.';
+$string['error:generic'] = '{$a}';
 $string['error:minimum'] = 'Moyasar needs at least 1.00 (0.100 in BHD or KWD) to take a payment.';
 $string['error:owner'] = 'The payment went through, but {$a} could not record it. Contact the site administrator.';
 $string['error:secretkey'] = 'Enter a Moyasar secret key. Test keys start with sk_test_, live keys with sk_live_. The publishable key (pk_) does not work here.';

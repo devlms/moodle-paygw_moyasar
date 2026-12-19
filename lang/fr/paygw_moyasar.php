@@ -32,6 +32,7 @@ $string['checkagain'] = 'Vérifier à nouveau';
 $string['error:api'] = 'Moyasar : {$a}';
 $string['error:busy'] = 'Ce paiement est en cours de vérification. Réessayez dans un instant.';
 $string['error:currency'] = 'Moyasar accepte SAR, AED, BHD, KWD, QAR et USD. Les prix dans d\'autres devises ne peuvent pas être payés avec ce moyen.';
+$string['error:generic'] = '{$a}';
 $string['error:minimum'] = 'Moyasar exige au moins 1,00 (0,100 en BHD ou KWD) pour un paiement.';
 $string['error:owner'] = 'Le paiement a été accepté, mais {$a} n\'a pas pu l\'enregistrer. Contactez l\'administrateur du site.';
 $string['error:secretkey'] = 'Saisissez une clé secrète Moyasar. Les clés de test commencent par sk_test_, les clés de production par sk_live_. La clé publique (pk_) ne convient pas ici.';

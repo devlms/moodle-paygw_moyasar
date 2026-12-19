@@ -231,7 +231,7 @@ final class checkout_manager_test extends \advanced_testcase {
             $client->create_invoice(client::invoice_payload(50, 'SAR', 'x', 'https://a/cb', 'https://a/ok', []));
             $this->fail('No invoice id or url, yet no error');
         } catch (\paygw_moyasar\api\api_exception $e) {
-            $this->assertStringContainsString('Amount must be at least 100', $e->getMessage());
+            $this->assertSame('Moyasar: Amount must be at least 100', $e->getMessage(), 'What the payer reads.');
         }
         $this->assertSame(['AED', 'BHD', 'KWD', 'QAR', 'SAR', 'USD'], \paygw_moyasar\gateway::get_supported_currencies());
     }
