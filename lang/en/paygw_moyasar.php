@@ -61,4 +61,5 @@ $string['privacy:metadata:paygw_moyasar:userid'] = 'The person paying.';
 $string['redirectnote'] = 'You pay on Moyasar\'s secure page, then come back here.';
 $string['secretkey'] = 'Secret key';
 $string['secretkey_help'] = 'From Settings, API keys in your Moyasar dashboard. A test key (sk_test_...) uses Moyasar\'s test mode, where no money moves; a live key (sk_live_...) takes real payments.';
+$string['secretsaved'] = 'Saved. Leave empty to keep it.';
 $string['waiting'] = 'Moyasar has not confirmed this payment yet. This usually takes a few seconds.';

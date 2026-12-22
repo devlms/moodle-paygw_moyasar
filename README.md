@@ -20,6 +20,8 @@ It works on its own, and also as a provider of the DevLMS payment hub, which off
 | Privacy API: invoices exported and deleted | Done |
 | Refunds from Moodle | Not yet. Refund from the Moyasar dashboard. |
 
+![What the payer sees: the price in riyals and one button to Moyasar.](docs/screenshots/checkout.png)
+
 ## Set up
 
 1. Install the plugin in `payment/gateway/moyasar` and finish the upgrade.

@@ -35,10 +35,8 @@
         <input type="hidden" name="sesskey" value="{{sesskey}}">
         {{#hidden}}<input type="hidden" name="{{name}}" value="{{value}}">{{/hidden}}
         {{#methods}}
-        <button type="submit" name="method" value="{{value}}" class="paygw-moyasar-method">
-            <span class="paygw-moyasar-method-label">{{label}}</span>
-            <span class="paygw-moyasar-method-help">{{help}}</span>
-        </button>
+        <button type="submit" name="method" value="{{value}}" class="btn btn-primary">{{label}}</button>
+        <span class="paygw-moyasar-method-help">{{help}}</span>
         {{/methods}}
     </form>
     <p class="paygw-moyasar-note">{{#str}}redirectnote, paygw_moyasar{{/str}}</p>

@@ -61,4 +61,5 @@ $string['privacy:metadata:paygw_moyasar:userid'] = 'La personne qui paie.';
 $string['redirectnote'] = 'Vous payez sur la page sécurisée de Moyasar, puis vous revenez ici.';
 $string['secretkey'] = 'Clé secrète';
 $string['secretkey_help'] = 'Dans Paramètres, Clés API, de votre tableau de bord Moyasar. Une clé de test (sk_test_...) utilise le mode test de Moyasar, sans mouvement d\'argent ; une clé de production (sk_live_...) encaisse de vrais paiements.';
+$string['secretsaved'] = 'Enregistré. Laissez vide pour le conserver.';
 $string['waiting'] = 'Moyasar n\'a pas encore confirmé ce paiement. Cela prend en général quelques secondes.';

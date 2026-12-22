@@ -5,7 +5,7 @@
 
 .paygw-moyasar-what {
     margin-bottom: .25rem;
-    color: #495057;
+    color: var(--bs-body-color, #495057);
 }
 
 .paygw-moyasar-cost {
@@ -17,30 +17,8 @@
 
 .paygw-moyasar-methods {
     display: grid;
-    gap: .75rem;
-}
-
-.paygw-moyasar-method {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: .9rem 1.1rem;
-    border: 1px solid #ced4da;
-    border-radius: .5rem;
-    background: #fff;
-    color: #1d2125;
-    text-align: left;
-}
-
-.paygw-moyasar-method:hover,
-.paygw-moyasar-method:focus {
-    border-color: var(--bs-primary, #0f6cbf);
-    box-shadow: 0 0 0 .2rem rgba(15, 108, 191, .25);
-}
-
-.paygw-moyasar-method-label {
-    font-size: 1.1rem;
-    font-weight: 700;
+    gap: .5rem;
+    justify-items: start;
 }
 
 .paygw-moyasar-method-help {

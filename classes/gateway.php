@@ -42,8 +42,16 @@ class gateway extends \core_payment\gateway {
      * @param \core_payment\form\account_gateway $form
      */
     public static function add_configuration_to_gateway_form(\core_payment\form\account_gateway $form): void {
+        \MoodleQuickForm::registerElementType(
+            'paygw_moyasar_secret',
+            __DIR__ . '/form/secret_element.php',
+            form\secret_element::class
+        );
+        $saved = $form->get_gateway_persistent()->get_configuration();
+        $secret = fn(string $name): array =>
+            !empty($saved[$name]) ? ['placeholder' => get_string('secretsaved', 'paygw_moyasar')] : [];
         $mform = $form->get_mform();
-        $mform->addElement('passwordunmask', 'secretkey', get_string('secretkey', 'paygw_moyasar'));
+        $mform->addElement('paygw_moyasar_secret', 'secretkey', get_string('secretkey', 'paygw_moyasar'), $secret('secretkey'));
         $mform->setType('secretkey', PARAM_RAW_TRIMMED);
         $mform->addHelpButton('secretkey', 'secretkey', 'paygw_moyasar');
         $mform->addElement(
