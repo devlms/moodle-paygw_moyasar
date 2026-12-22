@@ -34,7 +34,7 @@
 
 .paygw-moyasar-method:hover,
 .paygw-moyasar-method:focus {
-    border-color: #0f6cbf;
+    border-color: var(--bs-primary, #0f6cbf);
     box-shadow: 0 0 0 .2rem rgba(15, 108, 191, .25);
 }
 
@@ -44,12 +44,12 @@
 }
 
 .paygw-moyasar-method-help {
-    color: #5b6269;
+    color: var(--bs-secondary-color, #5b6269);
     font-size: .875rem;
 }
 
 .paygw-moyasar-note {
     margin-top: 1rem;
-    color: #5b6269;
+    color: var(--bs-secondary-color, #5b6269);
     font-size: .875rem;
 }

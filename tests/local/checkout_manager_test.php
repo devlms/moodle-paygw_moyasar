@@ -18,6 +18,12 @@ namespace paygw_moyasar\local;
 
 use paygw_moyasar\api\client;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_moyasar\local\checkout_manager::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_moyasar\local\callback::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_moyasar\api\client::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_moyasar\gateway::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_moyasar\event\payment_received::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_moyasar\event\payment_failed::class)]
 /**
  * Invoices from start to delivery, with Moyasar's answers mocked.
  *
